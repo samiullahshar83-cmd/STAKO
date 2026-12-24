@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#2b1b30"><meta name="description" content="STAKO — a colourful sunset block-stacking arcade game.">
+<title>STAKO — Build the tallest tower</title><link rel="stylesheet" href="style.css">
+</head>
+<body><main id="app">
+<canvas id="game" width="560" height="660" aria-label="STAKO block stacking game"></canvas>
+<section id="menu" class="modal"><h1>STAKO</h1><p>BUILD THE TALLEST TOWER IN TOWN</p><input id="player" maxlength="14" placeholder="type your name" autocomplete="off"><button id="play">PLAY</button><button id="how">HOW TO PLAY</button><button id="scores">HIGH SCORES</button></section>
+<section id="help" class="modal hidden"><h1>HOW TO PLAY</h1><div class="paper"><h3>RULES</h3><p>▪ Press SPACE, click or tap to drop the moving block.</p><p>▪ Align each block with the tower to keep it wide.</p><p>▪ Perfect alignment gives bonus points.</p><p>▪ Miss the tower and the game is over.</p><h3>CONTROLS</h3><p><b>SPACE / Click / Tap</b> — Drop block</p><p><b>P</b> — Pause / Resume</p><p><b>R</b> — Restart</p><p><b>ESC</b> — Main menu</p></div><button id="helpback">BACK TO MENU</button></section>
+<section id="scorescreen" class="modal hidden"><h1>SCOREBOARD</h1><div class="paper"><div id="scoretable"></div></div><button id="scoreback">BACK TO MENU</button></section>
+<section id="over" class="modal hidden"><h1>GAME OVER</h1><div class="paper"><p id="overplayer"></p><strong id="final">0</strong><p id="stats"></p></div><button id="again">PLAY AGAIN</button><button id="overmenu">MAIN MENU</button></section>
+<div id="controls" class="hidden"><button id="menubtn">MENU</button><button id="restart">RESTART</button><button id="pause">PAUSE</button></div>
+</main><script src="game.js"></script></body></html>
